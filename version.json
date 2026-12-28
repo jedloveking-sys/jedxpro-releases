@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/jedloveking-sys/jedxpro-releases/releases/download/v1.0.7/JedxPro.exe",
+  "version": "1.0.8",
+  "url": "https://github.com/jedloveking-sys/jedxpro-releases/releases/download/v1.0.8/JedxPro.exe",
   "sha256": "43cec86110a7f484bd6f089b0b2f0e114aed2b18d46b0aa5a20f82e92f69ad8d",
-  "notes": "New PC Capacity page, New What's New and Guide pages (EN/TH guide)"
+  "notes": "Bug fixes, Stability improvements"
 }
