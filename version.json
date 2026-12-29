@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
-  "url": "https://github.com/jedloveking-sys/jedxpro-releases/releases/download/v1.0.8/JedxPro.exe",
-  "sha256": "43cec86110a7f484bd6f089b0b2f0e114aed2b18d46b0aa5a20f82e92f69ad8d",
-  "notes": "Bug fixes, Stability improvements"
+  "version": "1.0.9",
+  "url": "https://github.com/jedloveking-sys/jedxpro-releases/releases/download/v1.0.9/JedxPro.exe",
+  "sha256": "ce41d6f5083cbae7cfc8892c5d7b1452d77054e09cb4039ac101c0f21ee4bf24",
+  "notes": "แก้ไขบางเครื่องอัพเดทไม่ได้"
 }
